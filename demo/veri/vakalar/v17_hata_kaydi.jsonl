@@ -1,0 +1,8 @@
+{"hata_id": "v17_h001", "tur": "format", "satir_id": 307321, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "united kingdom ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v17_h002", "tur": "format", "satir_id": 520134, "sutun": "Description", "temiz_deger": "PAISLEY PARK CARD", "kirli_deger": "PAISLEY PARK CARD ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v17_h003", "tur": "format", "satir_id": 300631, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "U.K.", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v17_h004", "tur": "format", "satir_id": 32370, "sutun": "Description", "temiz_deger": "WOODEN FRAME ANTIQUE WHITE", "kirli_deger": "WOODEN FRAME ANTIQUE WHITE ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v17_h005", "tur": "birebir_tekrar", "satir_id": 900001, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 507103}
+{"hata_id": "v17_h006", "tur": "birebir_tekrar", "satir_id": 900002, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 352209}
+{"hata_id": "v17_h007", "tur": "birebir_tekrar", "satir_id": 900003, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 353306}
+{"hata_id": "v17_h008", "tur": "birebir_tekrar", "satir_id": 900004, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 271855}

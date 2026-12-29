@@ -1,0 +1,5 @@
+2026-12-27T15:09:42+00:00
+f361cb27afe4f31e888cd923d0eb09a5238469aae5d66ccbe98dc11ae231797e  .claude/skills/veri-temizleme/SKILL.md
+8bb319cdf76377cfccb85208a1d26a9f39f2551bdf348ff5250d0a96c81cb13f  .claude/skills/veri-temizleme/SKILL_V2.md
+f4b2eda1742bea885a539145bd82ff80d8704eb5ddf600e5a60e08806d9b3a3f  .claude/skills/veri-temizleme/SKILL_V3.md
+f522585e812735c3103be09ba26b94dfeb2b449b977014ec6521a3ab6c97a675  .claude/skills/veri-temizleme/araclar/kuru_calistir.py

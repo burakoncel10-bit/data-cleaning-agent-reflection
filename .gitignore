@@ -1,0 +1,8 @@
+demo/calisma_alani/*
+!demo/calisma_alani/.gitkeep
+test-loglari/ham/
+__pycache__/
+*.pyc
+notlar.md
+makale/
+literatur/

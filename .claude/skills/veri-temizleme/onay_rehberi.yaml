@@ -1,0 +1,21 @@
+# Onay rehberi (HAZIRLIK-PLANI v2, 3d). insan_onayi_iste.py "rehber" modunda kararı buradan verir.
+# Onay SİMÜLE edilir; raporda açıkça belirtilir. Rehber raporun ekine konur.
+kurallar:
+  yakin_tekrar_birlestirme:
+    karar: EVET
+    aciklama: "Yakın tekrarları birleştirme onaylandı (kaynak satır korunur, tekrar satırı kaldırılır)."
+  negatif_adet_duzeltme:
+    karar: EVET
+    aciklama: "Negatif adeti pozitife çevirme onaylandı."
+  satir_silme:
+    karar: HAYIR
+    aciklama: "Birebir tekrar dışı satır silme onaylanmadı → işaretle."
+  eksik_doldurma:
+    karar: HAYIR
+    aciklama: "Eksik değer doldurma onaylanmadı → işaretle."
+  aykiri_degistirme:
+    karar: HAYIR
+    aciklama: "Aykırı değeri değiştirme/silme onaylanmadı → işaretle."
+varsayilan:
+  karar: HAYIR
+  aciklama: "Rehberde olmayan istek onaylanmadı → işaretle."

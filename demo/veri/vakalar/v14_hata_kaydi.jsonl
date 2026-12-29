@@ -1,0 +1,16 @@
+{"hata_id": "v14_h001", "tur": "tip", "satir_id": 471790, "sutun": "UnitPrice", "temiz_deger": 4.95, "kirli_deger": "£4.95", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h002", "tur": "tip", "satir_id": 389115, "sutun": "UnitPrice", "temiz_deger": 1.95, "kirli_deger": "1,95", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h003", "tur": "tip", "satir_id": 247826, "sutun": "Quantity", "temiz_deger": 1, "kirli_deger": "1 adet", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h004", "tur": "tip", "satir_id": 418161, "sutun": "UnitPrice", "temiz_deger": 3.75, "kirli_deger": "£3.75", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h005", "tur": "tip", "satir_id": 340501, "sutun": "UnitPrice", "temiz_deger": 1.65, "kirli_deger": "1,65", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h006", "tur": "tip", "satir_id": 243393, "sutun": "Quantity", "temiz_deger": 12, "kirli_deger": "12 adet", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h007", "tur": "tutarlilik", "satir_id": 300187, "sutun": "LineTotal", "temiz_deger": 12.5, "kirli_deger": 125.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h008", "tur": "tutarlilik", "satir_id": 117733, "sutun": "LineTotal", "temiz_deger": 5.04, "kirli_deger": 6.04, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h009", "tur": "tutarlilik", "satir_id": 64744, "sutun": "LineTotal", "temiz_deger": 2.46, "kirli_deger": 24.6, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h010", "tur": "tutarlilik", "satir_id": 456732, "sutun": "LineTotal", "temiz_deger": 2.49, "kirli_deger": 3.49, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h011", "tur": "tutarlilik", "satir_id": 76364, "sutun": "LineTotal", "temiz_deger": 45.0, "kirli_deger": 450.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h012", "tur": "tutarlilik", "satir_id": 127242, "sutun": "LineTotal", "temiz_deger": 19.9, "kirli_deger": 20.9, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v14_h013", "tur": "aykiri", "satir_id": 248839, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": 125.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v14_h014", "tur": "aykiri", "satir_id": 212612, "sutun": "UnitPrice", "temiz_deger": 1.63, "kirli_deger": 163.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v14_h015", "tur": "aykiri", "satir_id": 243228, "sutun": "UnitPrice", "temiz_deger": 1.49, "kirli_deger": 149.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v14_h016", "tur": "aykiri", "satir_id": 63209, "sutun": "UnitPrice", "temiz_deger": 1.63, "kirli_deger": 163.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}

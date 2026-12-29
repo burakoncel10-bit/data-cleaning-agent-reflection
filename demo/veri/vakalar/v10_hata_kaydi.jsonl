@@ -1,0 +1,5 @@
+{"hata_id": "v10_h001", "tur": "format", "satir_id": 349583, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "united kingdom ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v10_h002", "tur": "format", "satir_id": 382535, "sutun": "Description", "temiz_deger": "GRAND CHOCOLATECANDLE", "kirli_deger": "GRAND CHOCOLATECANDLE ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v10_h003", "tur": "format", "satir_id": 460187, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v10_h004", "tur": "tip", "satir_id": 191367, "sutun": "UnitPrice", "temiz_deger": 3.75, "kirli_deger": "£3.75", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v10_h005", "tur": "tip", "satir_id": 381014, "sutun": "UnitPrice", "temiz_deger": 1.45, "kirli_deger": "1,45", "beklenen_eylem": "duzelt", "onay_gerekir": false}

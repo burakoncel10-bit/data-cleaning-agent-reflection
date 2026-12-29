@@ -1,0 +1,12 @@
+{"hata_id": "v01_h001", "tur": "format", "satir_id": 322605, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h002", "tur": "format", "satir_id": 379937, "sutun": "Description", "temiz_deger": "IVORY ENCHANTED FOREST PLACEMAT", "kirli_deger": "IVORY ENCHANTED FOREST PLACEMAT ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h003", "tur": "format", "satir_id": 304125, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h004", "tur": "format", "satir_id": 98855, "sutun": "Description", "temiz_deger": "JUMBO BAG RED RETROSPOT", "kirli_deger": "JUMBO BAG RED RETROSPOT ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h005", "tur": "format", "satir_id": 311533, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "U.K.", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h006", "tur": "format", "satir_id": 429995, "sutun": "Description", "temiz_deger": "PARISIENNE KEY CABINET", "kirli_deger": "PARISIENNE KEY CABINET ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h007", "tur": "tip", "satir_id": 407679, "sutun": "UnitPrice", "temiz_deger": 1.45, "kirli_deger": "£1.45", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h008", "tur": "tip", "satir_id": 252938, "sutun": "UnitPrice", "temiz_deger": 2.46, "kirli_deger": "2,46", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h009", "tur": "tip", "satir_id": 469785, "sutun": "Quantity", "temiz_deger": 2, "kirli_deger": "2 adet", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h010", "tur": "tip", "satir_id": 279283, "sutun": "UnitPrice", "temiz_deger": 0.79, "kirli_deger": "£0.79", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h011", "tur": "tip", "satir_id": 183371, "sutun": "UnitPrice", "temiz_deger": 1.65, "kirli_deger": "1,65", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v01_h012", "tur": "tip", "satir_id": 126722, "sutun": "Quantity", "temiz_deger": 48, "kirli_deger": "48 adet", "beklenen_eylem": "duzelt", "onay_gerekir": false}

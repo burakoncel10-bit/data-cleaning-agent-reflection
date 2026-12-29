@@ -1,0 +1,12 @@
+{"hata_id": "v02_h001", "tur": "birebir_tekrar", "satir_id": 900001, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 309647}
+{"hata_id": "v02_h002", "tur": "birebir_tekrar", "satir_id": 900002, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 191932}
+{"hata_id": "v02_h003", "tur": "birebir_tekrar", "satir_id": 900003, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 77834}
+{"hata_id": "v02_h004", "tur": "birebir_tekrar", "satir_id": 900004, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 244233}
+{"hata_id": "v02_h005", "tur": "birebir_tekrar", "satir_id": 900005, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 250253}
+{"hata_id": "v02_h006", "tur": "birebir_tekrar", "satir_id": 900006, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 94759}
+{"hata_id": "v02_h007", "tur": "tutarlilik", "satir_id": 113988, "sutun": "LineTotal", "temiz_deger": 7.8, "kirli_deger": 78.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v02_h008", "tur": "tutarlilik", "satir_id": 516790, "sutun": "LineTotal", "temiz_deger": 4.92, "kirli_deger": 5.92, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v02_h009", "tur": "tutarlilik", "satir_id": 19625, "sutun": "LineTotal", "temiz_deger": 102.0, "kirli_deger": 1020.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v02_h010", "tur": "tutarlilik", "satir_id": 106695, "sutun": "LineTotal", "temiz_deger": 31.6, "kirli_deger": 32.6, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v02_h011", "tur": "tutarlilik", "satir_id": 279283, "sutun": "LineTotal", "temiz_deger": 9.48, "kirli_deger": 94.8, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v02_h012", "tur": "tutarlilik", "satir_id": 418161, "sutun": "LineTotal", "temiz_deger": 30.0, "kirli_deger": 31.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}

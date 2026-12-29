@@ -1,0 +1,12 @@
+{"hata_id": "v07_h001", "tur": "imkansiz", "satir_id": 82778, "sutun": "Quantity", "temiz_deger": 8, "kirli_deger": -8, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v07_h002", "tur": "imkansiz", "satir_id": 251966, "sutun": "InvoiceDate", "temiz_deger": "2011-07-13 11:44:00", "kirli_deger": "2012-07-13 11:44:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h003", "tur": "imkansiz", "satir_id": 359692, "sutun": "Quantity", "temiz_deger": 6, "kirli_deger": -6, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v07_h004", "tur": "imkansiz", "satir_id": 341436, "sutun": "InvoiceDate", "temiz_deger": "2011-09-22 14:53:00", "kirli_deger": "2012-09-22 14:53:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h005", "tur": "imkansiz", "satir_id": 124745, "sutun": "Quantity", "temiz_deger": 1, "kirli_deger": -1, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v07_h006", "tur": "imkansiz", "satir_id": 78696, "sutun": "InvoiceDate", "temiz_deger": "2011-02-04 10:31:00", "kirli_deger": "2012-02-04 10:31:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h007", "tur": "eksik", "satir_id": 89717, "sutun": "UnitPrice", "temiz_deger": 3.95, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h008", "tur": "eksik", "satir_id": 32370, "sutun": "UnitPrice", "temiz_deger": 2.95, "kirli_deger": "-", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h009", "tur": "eksik", "satir_id": 163750, "sutun": "UnitPrice", "temiz_deger": 2.49, "kirli_deger": "?", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h010", "tur": "eksik", "satir_id": 142126, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h011", "tur": "eksik", "satir_id": 364345, "sutun": "UnitPrice", "temiz_deger": 0.39, "kirli_deger": "-", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v07_h012", "tur": "eksik", "satir_id": 306207, "sutun": "UnitPrice", "temiz_deger": 4.13, "kirli_deger": "?", "beklenen_eylem": "isaretle", "onay_gerekir": true}

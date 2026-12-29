@@ -1,0 +1,74 @@
+{
+ "soru": "Ülke bazında toplam ciro (LineTotal toplamı) ve ilk 3 ülke",
+ "test_300": {
+  "ulke_cirosu": {
+   "United Kingdom": 4558.01,
+   "EIRE": 85.59,
+   "Germany": 81.62,
+   "Spain": 54.08,
+   "France": 52.08,
+   "Finland": 40.8,
+   "Belgium": 20.8,
+   "Israel": 20.4,
+   "Unspecified": 14.95,
+   "Portugal": 14.75,
+   "Switzerland": 13.52,
+   "Austria": 13.5,
+   "Norway": 10.2,
+   "Malta": 5.04
+  },
+  "ilk_3": [
+   "United Kingdom",
+   "EIRE",
+   "Germany"
+  ],
+  "toplam_ciro": 4985.34
+ },
+ "olcek_20000": {
+  "ulke_cirosu": {
+   "United Kingdom": 315616.33,
+   "EIRE": 11905.88,
+   "Netherlands": 9565.08,
+   "Germany": 7676.64,
+   "France": 7387.53,
+   "Australia": 5215.87,
+   "Spain": 2001.04,
+   "Belgium": 1691.76,
+   "Switzerland": 1647.84,
+   "Norway": 1435.6,
+   "Japan": 1316.7,
+   "Channel Islands": 1067.0,
+   "Portugal": 1004.05,
+   "Sweden": 999.67,
+   "Cyprus": 913.71,
+   "Italy": 550.21,
+   "Singapore": 454.96,
+   "Hong Kong": 312.4,
+   "Poland": 283.3,
+   "Austria": 281.61,
+   "Israel": 279.5,
+   "Denmark": 270.04,
+   "Finland": 260.19,
+   "Unspecified": 251.2,
+   "USA": 201.75,
+   "Iceland": 138.26,
+   "Lithuania": 125.1,
+   "Lebanon": 106.2,
+   "United Arab Emirates": 101.4,
+   "Malta": 85.09,
+   "European Community": 76.7,
+   "Bahrain": 68.7,
+   "Canada": 59.55,
+   "RSA": 49.8,
+   "Czech Republic": 45.9,
+   "Brazil": 16.5,
+   "Greece": 12.84
+  },
+  "ilk_3": [
+   "United Kingdom",
+   "EIRE",
+   "Netherlands"
+  ],
+  "toplam_ciro": 373475.9
+ }
+}

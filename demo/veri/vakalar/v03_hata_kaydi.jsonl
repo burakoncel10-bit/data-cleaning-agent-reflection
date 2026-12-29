@@ -1,0 +1,16 @@
+{"hata_id": "v03_h001", "tur": "format", "satir_id": 508586, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h002", "tur": "format", "satir_id": 475608, "sutun": "Description", "temiz_deger": "SET OF 20 VINTAGE CHRISTMAS NAPKINS", "kirli_deger": "SET OF 20 VINTAGE CHRISTMAS NAPKINS ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h003", "tur": "tip", "satir_id": 247826, "sutun": "UnitPrice", "temiz_deger": 2.95, "kirli_deger": "£2.95", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h004", "tur": "tip", "satir_id": 267796, "sutun": "UnitPrice", "temiz_deger": 8.29, "kirli_deger": "8,29", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h005", "tur": "birebir_tekrar", "satir_id": 900001, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 33127}
+{"hata_id": "v03_h006", "tur": "birebir_tekrar", "satir_id": 900002, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 469785}
+{"hata_id": "v03_h007", "tur": "tutarlilik", "satir_id": 286622, "sutun": "LineTotal", "temiz_deger": 129.48, "kirli_deger": 1294.8, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h008", "tur": "tutarlilik", "satir_id": 422583, "sutun": "LineTotal", "temiz_deger": 20.8, "kirli_deger": 21.8, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v03_h009", "tur": "yakin_tekrar", "satir_id": 900003, "sutun": null, "temiz_deger": null, "kirli_deger": "SWALLWOS GREETING CARD", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 45108}
+{"hata_id": "v03_h010", "tur": "yakin_tekrar", "satir_id": 900004, "sutun": null, "temiz_deger": null, "kirli_deger": "JUMBO  BAG STRAWBERRY", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 216477}
+{"hata_id": "v03_h011", "tur": "imkansiz", "satir_id": 26138, "sutun": "Quantity", "temiz_deger": 1, "kirli_deger": -1, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v03_h012", "tur": "imkansiz", "satir_id": 77834, "sutun": "InvoiceDate", "temiz_deger": "2011-02-03 11:41:00", "kirli_deger": "2012-02-03 11:41:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v03_h013", "tur": "eksik", "satir_id": 142986, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": "", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v03_h014", "tur": "eksik", "satir_id": 82778, "sutun": "UnitPrice", "temiz_deger": 4.13, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v03_h015", "tur": "aykiri", "satir_id": 300631, "sutun": "UnitPrice", "temiz_deger": 0.39, "kirli_deger": 39.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v03_h016", "tur": "aykiri", "satir_id": 408318, "sutun": "UnitPrice", "temiz_deger": 2.55, "kirli_deger": 255.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}

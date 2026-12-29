@@ -1,0 +1,6 @@
+# Karar eşikleri (HAZIRLIK-PLANI v2 Bölüm 6)
+tespit_f1: 0.80
+ele_alma_dogrulugu: 0.80
+tur_siniri: 8
+sayi_toleransi: 0.01
+analiz_ciro_toleransi: 0.01   # toplam ciro ±%1

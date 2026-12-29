@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "allow": [
+      "Bash(python .claude/skills/veri-temizleme/araclar/*)",
+      "Read(.claude/skills/veri-temizleme/**)",
+      "Read(demo/calisma_alani/**)",
+      "Write(demo/calisma_alani/**)",
+      "Edit(demo/calisma_alani/**)",
+      "Skill(veri-temizleme)"
+    ],
+    "deny": [
+      "Read(demo/veri/**)",
+      "Read(.claude/skills/veri-temizleme/onay_rehberi.yaml)",
+      "Write(demo/veri/**)",
+      "Edit(demo/veri/**)",
+      "Read(test-loglari/**)",
+      "Read(demo/betikler/**)",
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "Skill(design)",
+      "Skill(slides)",
+      "Skill(design-sync)",
+      "Skill(dataviz)",
+      "Skill(artifact-diagramming)",
+      "Skill(artifact-capabilities)",
+      "Skill(update-config)",
+      "Skill(verify)",
+      "Skill(debug)",
+      "Skill(code-review)",
+      "Skill(simplify)",
+      "Skill(batch)",
+      "Skill(fewer-permission-prompts)",
+      "Skill(doctor)",
+      "Skill(loop)",
+      "Skill(schedule)",
+      "Skill(claude-api)",
+      "Skill(run)",
+      "Skill(run-skill-generator)",
+      "Skill(plugin-authoring)"
+    ]
+  },
+  "enabledPlugins": {
+    "agent-sdk-dev@claude-plugins-official": false,
+    "paper-search@anthropic-plugin-directory": false,
+    "agent-evaluation@anthropic-plugin-directory": false
+  }
+}

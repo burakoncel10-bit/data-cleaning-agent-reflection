@@ -1,0 +1,12 @@
+{"hata_id": "v12_h001", "tur": "eksik", "satir_id": 289836, "sutun": "UnitPrice", "temiz_deger": 5.95, "kirli_deger": "", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h002", "tur": "eksik", "satir_id": 471790, "sutun": "UnitPrice", "temiz_deger": 4.95, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h003", "tur": "eksik", "satir_id": 246568, "sutun": "UnitPrice", "temiz_deger": 1.65, "kirli_deger": "-", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h004", "tur": "eksik", "satir_id": 219302, "sutun": "UnitPrice", "temiz_deger": 2.08, "kirli_deger": "?", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h005", "tur": "eksik", "satir_id": 279548, "sutun": "UnitPrice", "temiz_deger": 4.95, "kirli_deger": "", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h006", "tur": "eksik", "satir_id": 159975, "sutun": "UnitPrice", "temiz_deger": 2.55, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h007", "tur": "aykiri", "satir_id": 176926, "sutun": "UnitPrice", "temiz_deger": 4.13, "kirli_deger": 413.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h008", "tur": "aykiri", "satir_id": 322617, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": 125.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h009", "tur": "aykiri", "satir_id": 161660, "sutun": "UnitPrice", "temiz_deger": 4.96, "kirli_deger": 496.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h010", "tur": "aykiri", "satir_id": 128694, "sutun": "UnitPrice", "temiz_deger": 2.08, "kirli_deger": 208.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h011", "tur": "aykiri", "satir_id": 279283, "sutun": "UnitPrice", "temiz_deger": 0.79, "kirli_deger": 79.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v12_h012", "tur": "aykiri", "satir_id": 302613, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": 125.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}

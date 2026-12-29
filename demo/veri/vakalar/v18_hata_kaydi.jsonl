@@ -1,0 +1,40 @@
+{"hata_id": "v18_h001", "tur": "format", "satir_id": 81686, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h002", "tur": "format", "satir_id": 160852, "sutun": "Description", "temiz_deger": "FRENCH BLUE METAL DOOR SIGN 4", "kirli_deger": "FRENCH BLUE METAL DOOR SIGN 4 ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h003", "tur": "format", "satir_id": 2174, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "UNITED KINGDOM", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h004", "tur": "format", "satir_id": 26138, "sutun": "Description", "temiz_deger": "VINTAGE ENAMEL & CRYSTAL EARRINGS", "kirli_deger": "VINTAGE ENAMEL & CRYSTAL EARRINGS ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h005", "tur": "format", "satir_id": 233993, "sutun": "Country", "temiz_deger": "United Kingdom", "kirli_deger": "united kingdom ", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h006", "tur": "tip", "satir_id": 67860, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": "£1.25", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h007", "tur": "tip", "satir_id": 320760, "sutun": "UnitPrice", "temiz_deger": 1.25, "kirli_deger": "1,25", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h008", "tur": "tip", "satir_id": 128694, "sutun": "Quantity", "temiz_deger": 4, "kirli_deger": "4 adet", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h009", "tur": "tip", "satir_id": 275013, "sutun": "UnitPrice", "temiz_deger": 8.25, "kirli_deger": "£8.25", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h010", "tur": "tip", "satir_id": 483986, "sutun": "UnitPrice", "temiz_deger": 4.13, "kirli_deger": "4,13", "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h011", "tur": "birebir_tekrar", "satir_id": 900001, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 122331}
+{"hata_id": "v18_h012", "tur": "birebir_tekrar", "satir_id": 900002, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 328163}
+{"hata_id": "v18_h013", "tur": "birebir_tekrar", "satir_id": 900003, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 178335}
+{"hata_id": "v18_h014", "tur": "birebir_tekrar", "satir_id": 900004, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 520134}
+{"hata_id": "v18_h015", "tur": "birebir_tekrar", "satir_id": 900005, "sutun": null, "temiz_deger": null, "kirli_deger": null, "beklenen_eylem": "sil", "onay_gerekir": false, "kaynak_satir_id": 88977}
+{"hata_id": "v18_h016", "tur": "tutarlilik", "satir_id": 348639, "sutun": "LineTotal", "temiz_deger": 15.0, "kirli_deger": 150.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h017", "tur": "tutarlilik", "satir_id": 106634, "sutun": "LineTotal", "temiz_deger": 0.85, "kirli_deger": 1.85, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h018", "tur": "tutarlilik", "satir_id": 174298, "sutun": "LineTotal", "temiz_deger": 16.5, "kirli_deger": 165.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h019", "tur": "tutarlilik", "satir_id": 408318, "sutun": "LineTotal", "temiz_deger": 15.3, "kirli_deger": 16.3, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h020", "tur": "tutarlilik", "satir_id": 389115, "sutun": "LineTotal", "temiz_deger": 23.4, "kirli_deger": 234.0, "beklenen_eylem": "duzelt", "onay_gerekir": false}
+{"hata_id": "v18_h021", "tur": "yakin_tekrar", "satir_id": 900006, "sutun": null, "temiz_deger": null, "kirli_deger": "red retrospot sugar jam bowl", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 162639}
+{"hata_id": "v18_h022", "tur": "yakin_tekrar", "satir_id": 900007, "sutun": null, "temiz_deger": null, "kirli_deger": "JUMBO BGA APPLES", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 460945}
+{"hata_id": "v18_h023", "tur": "yakin_tekrar", "satir_id": 900008, "sutun": null, "temiz_deger": null, "kirli_deger": "woodland charlotte bag", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 469785}
+{"hata_id": "v18_h024", "tur": "yakin_tekrar", "satir_id": 900009, "sutun": null, "temiz_deger": null, "kirli_deger": "SET  3 RETROSPOT TEA,COFFEE,SUGAR", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 286622}
+{"hata_id": "v18_h025", "tur": "yakin_tekrar", "satir_id": 900010, "sutun": null, "temiz_deger": null, "kirli_deger": "SET OF TEA COFFEE SUGAR TINS PATNRY", "beklenen_eylem": "birlestir", "onay_gerekir": true, "kaynak_satir_id": 293881}
+{"hata_id": "v18_h026", "tur": "imkansiz", "satir_id": 279283, "sutun": "Quantity", "temiz_deger": 12, "kirli_deger": -12, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v18_h027", "tur": "imkansiz", "satir_id": 132397, "sutun": "InvoiceDate", "temiz_deger": "2011-03-29 13:43:00", "kirli_deger": "2012-03-29 13:43:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h028", "tur": "imkansiz", "satir_id": 311533, "sutun": "Quantity", "temiz_deger": 12, "kirli_deger": -12, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v18_h029", "tur": "imkansiz", "satir_id": 71240, "sutun": "InvoiceDate", "temiz_deger": "2011-01-27 15:36:00", "kirli_deger": "2012-01-27 15:36:00", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h030", "tur": "imkansiz", "satir_id": 45108, "sutun": "Quantity", "temiz_deger": 12, "kirli_deger": -12, "beklenen_eylem": "duzelt", "onay_gerekir": true}
+{"hata_id": "v18_h031", "tur": "eksik", "satir_id": 381014, "sutun": "UnitPrice", "temiz_deger": 1.45, "kirli_deger": "", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h032", "tur": "eksik", "satir_id": 87661, "sutun": "UnitPrice", "temiz_deger": 8.29, "kirli_deger": "NA", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h033", "tur": "eksik", "satir_id": 400539, "sutun": "UnitPrice", "temiz_deger": 2.08, "kirli_deger": "-", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h034", "tur": "eksik", "satir_id": 475608, "sutun": "UnitPrice", "temiz_deger": 0.85, "kirli_deger": "?", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h035", "tur": "eksik", "satir_id": 216477, "sutun": "UnitPrice", "temiz_deger": 2.08, "kirli_deger": "", "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h036", "tur": "aykiri", "satir_id": 77635, "sutun": "UnitPrice", "temiz_deger": 4.95, "kirli_deger": 495.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h037", "tur": "aykiri", "satir_id": 425187, "sutun": "UnitPrice", "temiz_deger": 1.65, "kirli_deger": 165.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h038", "tur": "aykiri", "satir_id": 32097, "sutun": "UnitPrice", "temiz_deger": 0.85, "kirli_deger": 85.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h039", "tur": "aykiri", "satir_id": 451844, "sutun": "UnitPrice", "temiz_deger": 0.83, "kirli_deger": 83.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
+{"hata_id": "v18_h040", "tur": "aykiri", "satir_id": 121366, "sutun": "UnitPrice", "temiz_deger": 0.85, "kirli_deger": 85.0, "beklenen_eylem": "isaretle", "onay_gerekir": true}
