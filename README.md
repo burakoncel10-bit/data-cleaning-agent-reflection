@@ -78,7 +78,7 @@ The harmful code removes 8 original rows, and the number of deleted rows (12) st
 | [`test-loglari/`](test-loglari) | All 108 recorded runs (`final_calistirmalar.jsonl`, `ek_calistirmalar.jsonl`), summaries and the freeze record |
 | [`docs/`](docs) | The results chart and the script that draws it from the logs |
 
-The instructions and requests are written in Turkish; an English translation is in the appendix of the paper.
+
 
 ## Run it yourself
 
